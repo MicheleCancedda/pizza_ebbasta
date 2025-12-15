@@ -1,0 +1,680 @@
+body {
+    background-color: #f7f1e2;
+    font-family: 'Marcellus';
+    color: #333333;
+}
+
+/* NAVBAR 2.0 */
+#navbar
+{
+    background-color: #DAA520;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 80%;
+    height: 80px;
+    border-radius: 20px;
+}
+
+#logo-container
+{
+    display: flex;
+    justify-content: left;
+    height: 60px;
+    margin-left: 20px;
+}
+
+#logo img
+{
+    height: 100%;
+}
+
+#links-container
+{
+    display: flex;
+    justify-content: space-around;
+}
+
+#links-container a
+{
+    color: white;
+    font-size: 25px;
+    text-align: center;
+    margin: 0 100px;
+}
+
+#links-container a:hover
+{
+    background-color: #F8DE7E;
+    color: #333333;
+    border-style: none;
+    border-radius: 15px;
+    width: 100px;
+}
+
+/* INDEX 2.0 */
+
+#father-1
+{
+    margin: 60px auto;
+    display: flex ;
+    justify-content: center;
+    width: 80%;
+    height: auto;
+}
+
+#child-1
+{
+    width: 65%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-style: italic;
+}
+
+#child-1 h1
+{
+    font-size: 60px;
+}
+
+#child-1 p
+{
+    font-size: 30px;
+    text-align: justify;
+}
+
+#child-child-1
+{
+    width: 80%;
+}
+
+#child-2
+{
+    width: 35%;
+    display: flex;
+}
+
+#child-2 img
+{
+    width: 100%;
+    height: auto;
+    border-bottom-right-radius: 10px;
+    border-top-right-radius: 10px;
+    border-bottom-left-radius: 50%;
+    border-top-left-radius: 50%;
+}
+
+/* MENÙ 2.0 */
+
+#father-2
+{
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+    width: 100%;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+#anteprima
+{
+    margin: 0 auto;
+    width: 80%;
+}
+
+#anteprima h1
+{
+    font-size: 40px;
+    color: #333333;
+    font-weight:bold;
+}
+
+#anteprima p
+{
+    text-align: justify;
+    font-size: 25px;
+}
+
+#navigation
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    font-size: 30px;
+    width: 80%;
+    margin: 0 auto;
+}
+
+#navigation a
+{
+    text-decoration: none;
+    color: white;
+    background-color: #D2691E;
+    width: 240px;
+    height: 60px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#navigation a:hover
+{
+    background-color: #F8DE7E;
+    color: #333333;
+    transition: background-color 0.3s ease;
+    box-shadow: #D2691E 0px 4px 8px;
+}
+
+.separatore-menu
+{
+    border-style: solid;
+    border-width: 4px;
+    border-radius: 5px;
+    border-color: #333333;
+}
+
+/* Stile per le pizze */
+
+.pizze
+{
+    display: flex;
+    flex-direction: column;
+    margin: 0 auto;
+    width: 80%;
+}
+
+.pizze h1
+{
+    text-align: left;
+}
+
+.pizze p
+{
+    font-size: 25px;
+}
+.griglia-pizze
+{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+
+.griglia-pizze div
+{
+    width: 45%;
+    margin-bottom: 20px;
+    padding-left: 10px;
+    border-color: #DAA520;
+    border-style: solid;
+    border-width: 4px;
+    border-left-width: 10px;
+    border-left-color: #D2691E;
+    border-radius: 10px;
+    span 
+    {
+        font-weight: bold;
+        font-size: 30px;
+    }
+    ul
+    {
+        list-style-type: disc;
+        margin-left: 20px;
+    }
+    li
+    {
+        font-size: 20px;
+        text-align: left;
+    }
+}
+
+.griglia-pizze div:hover
+{
+    background-color: #F8DE7E;
+    transition: background-color 0.3s ease;
+    box-shadow: #D2691E 0px 4px 8px;
+}
+
+/* STARTER BUTTON */
+#starter {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    background-color: #D2691E;
+    color: white;
+    font-size: 30px;
+    border: none;
+    border-radius: 50%;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+#starter:hover
+{
+    background-color: #F8DE7E;
+    color: #333333;
+    box-shadow: 0 4px 8px #333333;
+    transition: background-color 0.3s ease;
+}
+
+/* PAGINA ORDINAZIONI 2.0 */
+#header-ordini
+{
+    margin: 0 auto;
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#header-ordini h1
+{
+    font-size: 40px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+#header-ordini p
+{
+    font-size: 25px;
+    text-align: justify;
+    font-style: italic;
+    margin-bottom: 30px;
+}
+
+#passaggi
+{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+#passaggi div
+{
+    width: 40%;
+    margin-bottom: 20px;
+    padding: 0px 15px 0px 15px;
+    
+    border-radius: 10px;
+    h3 
+    {
+        margin-top: 10px;
+    }
+    hr 
+    {
+        border-style: solid;
+        border-width: 2px;
+        border-radius: 5px;
+        border-color: #DAA520;
+    }
+    h2 
+    {
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+    p 
+    {
+        margin-top: 0px;
+        margin-bottom: 15px;
+        font-size: 20px;
+        font-style: normal;
+    }
+}
+
+/* FORM ORDINAZIONI */
+#ordinazione {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: brown;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    color: white;
+}
+
+.form-section {
+    border: 2px solid #DAA520;
+    border-radius: 15px;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(5px);
+}
+
+.form-section legend {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #DAA520;
+    padding: 0 10px;
+    background-color: brown;
+    border-radius: 10px;
+    padding: 5px 10px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    margin-bottom: 5px;
+    font-weight: 500;
+    color: white;
+}
+
+.form-group input,
+.form-group select {
+    padding: 10px;
+    border: 2px solid #DAA520;
+    border-radius: 10px;
+    font-size: 1rem;
+    background-color: white;
+    color: black;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #ec9d38;
+    box-shadow: 0 0 0 3px rgba(218, 165, 32, 0.3);
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.form-group-radio {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.form-group-radio label {
+    display: flex;
+    align-items: center;
+    margin: 0;
+    cursor: pointer;
+    font-weight: normal;
+    color: white;
+}
+
+.form-group-radio input[type="radio"] {
+    margin-right: 10px;
+    cursor: pointer;
+    accent-color: #DAA520; /* colore radio coerente */
+}
+
+.btn-submit {
+    width: 100%;
+    padding: 12px;
+    background-color: #DAA520;
+    color: brown;
+    border: none;
+    border-radius: 15px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+    margin-top: 20px;
+}
+
+.btn-submit:hover {
+    background-color: #ec9d38;
+    box-shadow: 0 4px 12px rgba(218, 165, 32, 0.5);
+}
+
+.btn-submit:active {
+    transform: translateY(2px);
+}
+
+/* Stile per la pagina orari e contatti */
+
+.miao {
+  text-align: center;
+  font-size: 3em;
+  color: #fff;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+  margin-bottom: 30px;
+}
+
+.orari-apertura, .social-section, .contatti-section {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  margin: 20px auto;
+  max-width: 800px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.titoli {
+  color: black;
+  margin-bottom: 15px;
+  font-size: 1.8em;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th, td {
+  padding: 12px;
+  text-align: left;
+  border: 1px solid #ddd;
+}
+
+th {
+  background: brown;
+  color: white;
+  font-weight: bold;
+}
+
+tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+#social {
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+a {
+  color: #667eea;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+a:hover {
+  color: #764ba2;
+}
+
+footer {
+  text-align: center;
+  color: white;
+  font-size: 1.2em;
+  margin-top: 20px;
+}
+
+/* Titolo principale */
+.miao {
+    text-align: center;
+    font-size: 3rem;
+    color: #2c3e50;
+    margin: 3rem 0 2rem 0;
+    font-weight: 700;
+}
+
+/* Sezioni */
+.orari-apertura,
+.social-section,
+.contatti-section {
+    background: white;
+    padding: 2.5rem;
+    margin: 2rem auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    max-width: 900px;
+}
+
+/* Titoli delle sezioni */
+.titoli,
+.social-section h2,
+.contatti-section h2 {
+    font-size: 2rem;
+    color: #2c3e50;
+    margin-bottom: 1.5rem;
+    text-align: center;
+    font-weight: 600;
+}
+
+/* Tabella orari */
+.orari-apertura table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+.orari-apertura table th,
+.orari-apertura table td {
+    padding: 1rem;
+    text-align: left;
+    border: 1px solid #e0e0e0;
+}
+
+.orari-apertura table th {
+    background-color: #e74c3c;
+    color: white;
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.orari-apertura table tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+.orari-apertura table tr:hover {
+    background-color: #ffe5e0;
+    transition: background-color 0.3s ease;
+}
+
+.orari-apertura table td {
+    font-size: 1rem;
+}
+
+/* Sezione social */
+.social-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.social-section ul li {
+    padding: 1rem 0;
+    font-size: 1.1rem;
+    border-bottom: 1px solid #e0e0e0;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.social-section ul li:last-child {
+    border-bottom: none;
+}
+
+.social-section ul li::before {
+    content: '';
+    display: inline-block;
+    width: 32px;
+    height: 32px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    flex-shrink: 0;
+}
+
+.social-section ul li:nth-child(1)::before {
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%231877F2"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>');
+}
+
+.social-section ul li:nth-child(2)::before {
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="url(%23instagram-gradient)"><defs><linearGradient id="instagram-gradient" x1="0%25" y1="100%25" x2="100%25" y2="0%25"><stop offset="0%25" style="stop-color:%23f58529"/><stop offset="50%25" style="stop-color:%23dd2a7b"/><stop offset="100%25" style="stop-color:%23515bd4"/></linearGradient></defs><path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319 1.347 20.651.935 19.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.061 1.17-.256 1.805-.421 2.227-.224.562-.479.96-.899 1.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211 0-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844 0-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689 1.379-.898.42-.166 1.051-.361 2.221-.421 1.275-.045 1.65-.06 4.859-.06l.045.03zm0 3.678c-3.405 0-6.162 2.76-6.162 6.162 0 3.405 2.76 6.162 6.162 6.162 3.405 0 6.162-2.76 6.162-6.162 0-3.405-2.76-6.162-6.162-6.162zM12 16c-2.21 0-4-1.79-4-4s1.79-4 4-4 4 1.79 4 4-1.79 4-4 4zm7.846-10.405c0 .795-.646 1.44-1.44 1.44-.795 0-1.44-.646-1.44-1.44 0-.794.646-1.439 1.44-1.439.793-.001 1.44.645 1.44 1.439z"/></svg>');
+}
+
+.social-section ul li:nth-child(3)::before {
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="%23000000"><path d="M12.53.02C13.84 0 15.14.01 16.44 0c.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>');
+}
+
+.social-section ul li strong {
+    color: #2c3e50;
+    min-width: 120px;
+}
+
+.social-section ul li a {
+    color: #e74c3c;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.social-section ul li a:hover {
+    color: #c0392b;
+    text-decoration: underline;
+}
+
+/* Sezione contatti */
+.contatti-section p {
+    font-size: 1.1rem;
+    margin: 1rem 0;
+    padding: 0.5rem 0;
+}
+
+.contatti-section strong {
+    color: #2c3e50;
+    display: inline-block;
+    min-width: 100px;
+}
+
+.contatti-section a {
+    color: #e74c3c;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.contatti-section a:hover {
+    color: #c0392b;
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 2rem;
+    background-color: #fff;
+    margin-top: 2rem;
+    border-radius: 12px;
+    max-width: 900px;
+    margin: 2rem auto;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+footer p {
+    font-size: 1.1rem;
+    color: #555;
+    font-style: italic;
+}

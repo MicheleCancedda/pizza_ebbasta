@@ -1,0 +1,479 @@
+[
+    {
+        "pizze-classiche":
+        {
+            "intestazione" :
+            {
+                "titolo" : "Pizze Classiche: L'Essenza della Tradizione",
+                "descrizione" : "Le nostre pizze classiche sono un omaggio alla tradizione napoletana, preparate con ingredienti semplici ma eccezionali, per un sapore che non passa mai di moda."
+            },
+            "pizze" :
+            [
+                {
+                    "nome" : "Margherita : ",
+                    "prezzo" : 8.5,
+                    "descrizione" : "L'iconica pizza napoletana, un equilibrio perfetto di sapori mediterranei.",
+                    "ingredienti" :
+                    [
+                        "Pomodoro San Marzano D.O.P",
+                        "Mozzarella Fior di Latte",
+                        "Basilico Fresco",
+                        "Olio Extra Vergine d'Oliva"
+                    ]
+                },
+                {
+                    "nome" : "Diavola : ",
+                    "prezzo" : 9.5,
+                    "descrizione" : "Per gli amanti del piccante, una pizza dal carattere deciso e avvolgente.",
+                    "ingredienti" :
+                    [
+                        "Pomodoro San Marzano D.O.P",
+                        "Mozzarella Fior di Latte",
+                        "Salame Piccante (Calabrese)",
+                        "Peperoncino Fresco"
+                    ]
+                },
+                {
+                    "nome" : "Quattro Stagioni : ",
+                    "prezzo" : 10.5,
+                    "descrizione" : "Un trionfo di ingredienti che rappresentano le quattro stagioni, sapientemente divisi.",
+                    "ingredienti" :
+                    [
+                        "Pomodoro San Marzano D.O.P",
+                        "Mozzarella Fior di Latte",
+                        "Prosciutto Cotto",
+                        "Funghi Champignon",
+                        "Carciofi",
+                        "Olive Nere"
+                    ]
+                },
+                {
+                    "nome" : "Marinara : ",
+                    "prezzo" : 7.5,
+                    "descrizione" : "La semplicità e l'intensità dei sapori autentici, senza formaggio.",
+                    "ingredienti" :
+                    [
+                        "Pomodoro San Marzano D.O.P",
+                        "Aglio Fresco",
+                        "Origano",
+                        "Olio Extra Vergine d'Oliva"
+                    ]
+                }
+            ]
+        },
+        "pizze-speciali" :
+        {
+            "intestazione" :
+            {
+                "titolo" : "Pizze Speciali: Le nostre Creazioni Uniche",
+                "descrizione" : "Lasciati sorprendere dalle nostre pizze speciali, nate dalla creatività dei nostri pizzaioli e dall'incontro di sapori audaci e innovativi, perfette per chi creca qualcosa di nuovo."
+            },
+            "pizze" :
+            [
+                {
+                    "nome" : "PizzaEbbasta : ",
+                    "prezzo" : 12.00,
+                    "descrizione" : "La nostra specialità, un connubio esplosivo di gusto e ingredienti di prima scelta che celebra il nostro spirito.",
+                    "ingredienti" : 
+                    [
+                        "Crema di Zucca",
+                        "Mozzarella di Bufala",
+                        "Salsiccia Artigianale",
+                        "Cipolla Caramellata",
+                        "Olio al Rosmarino"
+                    ]
+                },
+                {
+                    "nome" : "Tartufata : ",
+                    "prezzo" : 13.5,
+                    "descrizione" : "Un'esperienza gourmet per gli amanti del tartufo, dal profumo intenso e raffinato.",
+                    "ingredienti" :
+                    [
+                        "Base Bianca (senza pomodoro)",
+                        "Mozzarella Fior di Latte",
+                        "Tartufo di Norcia",
+                        "Salsa Tartufata",
+                        "Scaglie di Parmigiano Reggiano"
+                    ]
+                },
+                {
+                    "nome" : "Carbonara : ",
+                    "prezzo" : 11,
+                    "descrizione" : "Un classico della cucina romana reinterpretato sulla pizza, ricco e saporito.",
+                    "ingredienti" : 
+                    [
+                        "Crema d'Uovo e Pecorino Romano",
+                        "Guanciale Croccante",
+                        "Pepe Nero Macinato Fresco",
+                        "Mozzarella Fior di Latte"
+                    ]
+                },
+                {
+                    "nome" : "Pistacchio e Mortadella : ",
+                    "prezzo" : 12.5,
+                    "descrizione" : "Un abbinamento insolito ma delizioso, dolce e salato, con ingredienti di alta qualità.",
+                    "ingredienti" : 
+                    [
+                        "Crema di Pistacchio",
+                        "Mozzarella Fior di Latte",
+                        "Mortadella I.G.P.",
+                        "Granella di Pistacchio"
+                    ]
+                }
+            ]
+        },
+        "pizze-gourmet" :
+        {
+            "intestazione" :
+            {
+                "titolo" : "Pizze Gourmet e Specialità della Casa: Nuove Esperienze di Gusto",
+                "descrizione" : "Esplora le nostre creazioni più ricercate e le specialità pensate per stupire il palato, con abbinamenti unici e ingredienti di alta qualità"
+            },
+            "pizze" :
+            [
+                {
+                    "nome" : "Quattro Formaggi : ",
+                    "prezzo" : 10,
+                    "descrizione" : "Un classico intramontabile per gli amanti dei formaggi, ricco e avvolgente.",
+                    "ingredienti" : 
+                    [
+                        "Mozzarella",
+                        "Gorgonzola",
+                        "Fontina",
+                        "Parmigiano Reggiano"
+                    ]
+                },
+                {
+                    "nome" : "Salmone e Crema di Formaggio : ",
+                    "prezzo" : 13,
+                    "descrizione" : "Eleganza e delicatezza per un gusto raffinato e sorprendente.",
+                    "ingredienti" : 
+                    [
+                        "Crema di Formaggio",
+                        "Mozzarella",
+                        "Salmone Affumicato",
+                        "Anneto"
+                    ]
+                },
+                {
+                    "nome" : "Melanzane alla Parmigiana : ",
+                    "prezzo" : 10.5,
+                    "descrizione" : "I sapori della tradizione siciliana in versione pizza, un vero comfort food.",
+                    "ingredienti" :
+                    [
+                        "Pomodoro",
+                        "Mozzarella",
+                        "Melanzane Fritte",
+                        "Parmigiano",
+                        "Basilico"
+                    ]
+                },
+                {
+                    "nome" : "Burrata e Pomodori : ",
+                    "prezzo" : 13.5,
+                    "descrizione" : "Freschezza e cremosità, un'esplosione di sapori mediterranei con colori vividi.",
+                    "ingredienti" :
+                    [
+                        "Pomodoro",
+                        "Burrata",
+                        "Pomodorini Freschi",
+                        "Basilico"
+                    ]
+                },
+                {
+                    "nome" : "Funghi Trifolati : ",
+                    "prezzo" : 9,
+                    "descrizione" : "L'aroma intenso dei funghi, un classico senza tempo per gli amanti del bosco",
+                    "ingredienti" :
+                    [
+                        "Pomodoro",
+                        "Mozzarella",
+                        "Funghi Misti Trifolati",
+                        "Prezzemolo"
+                    ]
+                },
+                {
+                    "nome" : "Caprese Gourmet : ",
+                    "prezzo" : 12.5,
+                    "descrizione" : "Un'interpretazione raffinata della classica insalata caprese, fresca e saporita",
+                    "ingredienti" :
+                    [
+                        "Base Bianca (senza pomodoro)",
+                        "Mozzarella di Bufala",
+                        "Pomodori Confit",
+                        "Basilico Fresco",
+                        "Pesto leggero"
+                    ]
+                },
+                {
+                    "nome" : "Prosciutto e Rucola : ",
+                    "prezzo" : 11.5,
+                    "descrizione" : "Fresca e saporita, un connubio leggero e gustoso",
+                    "ingredienti" :
+                    [
+                        "Pomodoro",
+                        "Mozzarella",
+                        "Prosciutto Crudo",
+                        "Rucola",
+                        "Scaglie di Parmigiano"
+                    ]
+                },
+                {
+                    "nome" : "Spek e Gorgonzola : ",
+                    "prezzo" : 12,
+                    "descrizione" : "Un abbinamento audace dal sapore intenso e deciso, per palati forti.",
+                    "ingredienti" :
+                    [
+                        "Mozzarella",
+                        "Gorgonzola",
+                        "Speck Croccante"
+                    ]
+                },
+                {
+                    "nome" : "Broccoli e Salsiccia : ",
+                    "prezzo" : 11,
+                    "descrizione" : "Un classico rustico, saporito e confortante, tipico della cucina del sud Italia.",
+                    "ingredienti" :
+                    [
+                        "Mozzarella",
+                        "Salsiccia",
+                        "Broccoli (o Friarielli)",
+                        "Peperoncino"
+                    ]
+                },
+                {
+                    "nome" : "Pancetta e Cipolla : ",
+                    "prezzo" : 10.5,
+                    "descrizione" : "Dolcezza e sapidità in un equilibrio perfetto, un gusto ricco e appagante.",
+                    "ingredienti" :
+                    [
+                        "Pomodoro",
+                        "Mozzarella",
+                        "Pancetta Affumicata",
+                        "Cipolla Caramellata"
+                    ]
+                },
+                {
+                    "nome" : "Peperoni Arrostiti : ",
+                    "prezzo" : 9.5,
+                    "descrizione" : "Sapori estivi e vivaci, un tocco di colore e dolcezza sulla tua pizza.",
+                    "ingredienti" :
+                    [
+                        "Pomodoro",
+                        "Mozzarella",
+                        "Peperoni Gialli e Rossi Arrostiti",
+                        "Olive Nere"
+                    ]
+                },
+                {
+                    "nome" : "'Nduja e Ricotta : ",
+                    "prezzo" : 11,
+                    "descrizione" : "Il piccante della 'nduja calabrese incontra la delicateza della ricotta, un contrasto avvincente.",
+                    "ingredienti" :
+                    [
+                        "Pomodoro",
+                        "Mozzarella",
+                        "'Nduja di Spilinga",
+                        "Ricotta Fresca",
+                        "Basilico"
+                    ]
+                }
+            ]
+        },
+        "dolci-bevande" :
+        {
+            "intestazione" :
+            {
+                "titolo" : "Dolci e Bevande: La Perfetta Conclusione",
+                "descrizione" : "Conludi il tuo pasto con un tocco di dolcezza o rinfrescati con la nostra selezione di bevande, pensate per completare al meglio la tua esperienza gastronomica."
+            },
+            "dolce" :
+            [
+                {
+                    "intestazione" :
+                    {
+                        "titolo" : "Dolci della Casa",
+                        "descrizione" : "Le nostre creazioni dolci, fatte in casa con amore, sono il modo migliore per chiudere in bellezza."
+                    },
+                    "dolci" :
+                    [
+                        {
+                            "nome" : "Tiramisù Classico : ",
+                            "prezzo" : 5,
+                            "descrizione" : "Il dessert italiano per eccellenza, cremoso e avvolgente con savoiardi, caffè, mascarpone e cacao.",
+                            "ingredienti" :
+                            [
+                                "Savoiardi",
+                                "Caffè Espresso",
+                                "Crema al Mascarpone",
+                                "Cacao Amaro"
+                            ]
+                        },
+                        {
+                            "nome" : "Cannoli Siciliani : ",
+                            "prezzo" : 4.5,
+                            "descrizione" : "Croccanti scorze ripiene di ricotta fresca, canditi e gocce di cioccolato. ",
+                            "ingredienti" : 
+                            [
+                                "Scorza fritta",
+                                "Ricotta di pecora",
+                                "Gocce di cioccolato",
+                                "Frutta candita"
+                            ]
+                        },
+                        {
+                            "nome" : "Gelato Artigianale : ",
+                            "prezzo" : 4,
+                            "descrizione" : "Gusti sempre freschi e selezionati, prodotti con ingredienti naturali di stagione.",
+                            "ingredienti" :
+                            [
+                                "Latte Fresco",
+                                "Panna",
+                                "Ingredienti stagionali (es. Frutta, Cioccolato)"
+                            ]
+                        },
+                        {
+                            "nome" : "Panna Cotta : ",
+                            "prezzo" : 5.5,
+                            "descrizione" : "Un classico della cucina italiana, morbida e vellutata, con una salsa a scelta.",
+                            "ingredienti" :
+                            [
+                                "Panna Fresca",
+                                "Zucchero",
+                                "Vaniglia",
+                                "Salsa ai frutti di bosco o caramello"
+                            ]
+                        },
+                        {
+                            "nome" : "Zabaglione : ",
+                            "prezzo" : 5,
+                            "descrizione" : "Dolce al cucchiaio spumoso avvolgente, perfetto per accompagnare biscotti secchi.",
+                            "ingredienti" : 
+                            [
+                                "Tuorli d'uovo",
+                                "Zucchero",
+                                "Marsala"
+                            ]
+                        },
+                        {
+                            "nome": "Panettone Stagionale : ",
+                            "prezzo" : 6,
+                            "descrizione" : "Durante le festività, deliziati con il nostro panettone artigianale, un dolce soffice e profumato.",
+                            "ingredienti" :
+                            [
+                                "Farina",
+                                "Uova",
+                                "Burro",
+                                "Frutta candita e uvetta"
+                            ]
+                        }
+                    ]
+                }
+            ],
+            "bevanda" :
+            [
+                {
+                    "intestazione" :
+                    {
+                        "titolo" : "Bevande Selezionate",
+                        "descrizione" : "Accompagna la tua pizza o rinfrescati con la nostra offerta di bevande."
+                    },
+                    "bevande" :
+                    [
+                        {
+                            "nome" : "Vini Rossi e Bianchi",
+                            "descrizione" : "Una selezione curata delle migliori cantine, per esaltare ogni sapore.",
+                            "elenco" :
+                            [
+                                {
+                                    "nome" : "Chianti Classico: ",
+                                    "descrizione" : "Vino rosso corposo, note fruttate e speziate. €",
+                                    "prezzo" : 18
+                                },
+                                {
+                                    "nome" : "Barbera d'Asti: ",
+                                    "descrizione" : "Vino rosso elegante, fresco e corposo. €",
+                                    "prezzo" : 16
+                                },
+                                {
+                                    "nome" : "Pinot Grigio: ",
+                                    "descrizione" : "Vino bianco leggero, fresco e aromatico. €",
+                                    "prezzo" : 14
+                                },
+                                {
+                                    "nome" : "Vermentino di Sardegna: ",
+                                    "descrizione" : "Vino bianco sapido, con sentori mediterranei. €",
+                                    "prezzo" : 15
+                                }
+                            ]
+                        },
+                        {
+                            "nome" : "Birre Artigianali e Nazionali",
+                            "descrizione" : "Dalla classiche Lager alle Stout, per tutti i gusti.",
+                            "elenco" :
+                            [
+                                {
+                                    "nome" : "Peroni Nastro Azzurro: ",
+                                    "descrizione" : "Lager italiana, fresca e leggera. € ",
+                                    "prezzo" : 4.5
+                                },
+                                {
+                                    "nome" : "Moretti Originale: ",
+                                    "descrizione" : "Birra chiara tradizionale, equilibrata. €",
+                                    "prezzo" : 4.5
+                                },
+                                {
+                                    "nome" : "Birre Artigianali Locali: ",
+                                    "descrizione" : "Selezione a rotazione di birrifici del territorio. €",
+                                    "prezzo" : 6
+                                },
+                                {
+                                    "nome" : "IPA",
+                                    "descrizione" : "Birra luppolata, dal gusto intenso e amaro. €",
+                                    "prezzo" : 7
+                                }
+                            ]
+                        },
+                        {
+                            "nome" : "Soft Drinks e Acque Speciali",
+                            "descrizione" : "Per dissetarti con gusto o concludere il pasto con energia.",
+                            "elenco" : 
+                            [
+                                {
+                                    "nome" : "Coca-Cola / Fanta: ",
+                                    "descrizione" : "Le classiche bibite gassate. €",
+                                    "prezzo" : 2.5
+                                },
+                                {
+                                    "nome" : "Acqua San Pellegrino: ",
+                                    "descrizione" : "Acqua minerale frizzante italiana. €",
+                                    "prezzo" : 2
+                                },
+                                {
+                                    "nome" : "Succhi di Frutta Freschi: ",
+                                    "descrizione" : "Arancia, ananas, mela, ACE. €",
+                                    "prezzo" : 3
+                                },
+                                {
+                                    "nome" : "Caffè Espresso: ",
+                                    "descrizione" : "Un vero espresso italiano per concludere in bellezza. €",
+                                    "prezzo" : 1.5
+                                },
+                                {
+                                    "nome" : "Cappuccino",
+                                    "descrizione" : "Per gli amanti del caffè e del latte. €",
+                                    "prezzo" : 2.5
+                                },
+                                {
+                                    "nome" : "Tè Freddo",
+                                    "descrizione" : "Limone o pesca, dissetante e leggero. €",
+                                    "prezzo" : 3
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+]

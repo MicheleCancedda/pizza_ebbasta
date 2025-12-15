@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="it">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Ordinazioni</title>
+        <link rel="shortcut icon" href="immagini/logoPizzeria_finito.png" type="image/x-icon">
+        <link rel="stylesheet" href="styles/styles.css">
+        <script src="scripts/scriptOrdinazioni.js"></script>
+    </head>
+    <body>
+        <header>
+            <nav id="navbar">
+                <div id="logo-container">
+                    <img src="immagini/logoPizzeria_finito.png" alt="logo">
+                </div>
+                <div id="links-container">
+                    <a href="index.html">Home</a>
+                    <a href="menu.html">Menu</a>
+                    <a href="prenota.html">Ordina</a>
+                    <a href="aboutUs.html">Contatti</a>
+                </div>
+            </nav>
+        </header>
+        <main>
+            <div id="header-ordini">
+                <h1> Ordina la Tua Pizza: Facile, Veloce e Personalizzata </h1>
+                <p> Creare il tuo ordine è semplice e intuitivo. Personalizza la tua pizza, aggiungi dolci e bevande e decidi se ritirare o ricevere comodamente a casa. La tua pizza preferita è a portata di click! </p>
+                <div id="passaggi">
+                    <div>
+                        <h3>01</h3>
+                        <hr>
+                        <h2> Seleziona la pizza </h2>
+                        <p> Scegli la tua pizza preferita e personalizzala con ingredienti extra o doppie porzioni. Ogni dettaglio conta per la tua pizza perfetta. </p>
+                    </div>
+                    <div>
+                        <h3>02</h3>
+                        <hr>
+                        <h2> Aggiungi Dolci e Bevande </h2>
+                        <p> Completa il tuo ordine con i nostri deliziosi dolci della casa e una bevanda rinfrescante. La combinazione perfetta per ogni occasione. </p>
+                    </div>
+                    <div>
+                        <h3>03</h3>
+                        <hr>
+                        <h2> Dati di Consegna/Ritiro </h2>
+                        <p> Inserisci i tuoi dati e l'orario preferito per la consegna a domicilio o il ritiro in pizzeria. La tua comodità è la nostra priorità. </p>
+                    </div>
+                    <div>
+                        <h3>04</h3>
+                        <hr>
+                        <h2> Conferma e paga </h2>
+                        <p> Scegli il metodo di pagamento (online o alla consegna) e ricevi una conferma immediata via email o SMS. La tua pizza è in arrivo! </p>
+                    </div>
+                </div>
+                <p> Ordina ora e ricevi la tua pizza calda direttamente a casa! Il nostro sistema è ottimizzato per offrirti un'esperienza user-friendly impeccabile. </p>
+            </div>
+            <form id="ordinazione">
+                <!-- Step 1: Pizza -->
+                <fieldset class="form-section">
+                    <legend>📍 Step 1: Seleziona la Pizza</legend>
+                    <div class="form-group">
+                        <label for="selezionePizze">Seleziona la pizza che hai scelto nel menù:</label>
+                        <select id="selezionePizze" name="selezionePizze" required>
+                            <option value="">-- Scegli una pizza --</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="ingredientiExtra">Ingredienti extra (separati da virgola):</label>
+                        <input type="text" id="ingredientiExtra" name="ingredientiExtra" placeholder="Es: Funghi, Peperoni">
+                    </div>
+                    <div class="form-group">
+                        <label for="doppiaPorzione">Doppia porzione di un ingrediente (separati da virgola):</label>
+                        <input type="text" id="doppiaPorzione" name="doppiaPorzione" placeholder="Es: Mozzarella, Salame">
+                    </div>
+                </fieldset>
+
+                <!-- Step 2: Dolci e Bevande -->
+                <fieldset class="form-section">
+                    <legend>🍰 Step 2: Aggiungi Dolci e Bevande</legend>
+                    <div class="form-group">
+                        <label for="selezioneDolci">Scegli un dolce tra quelli disponibili:</label>
+                        <select id="selezioneDolci" name="selezioneDolci">
+                            <option value="">-- Scegli un dolce --</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="selezioneBevande">Seleziona la bevanda che preferisci:</label>
+                        <select id="selezioneBevande" name="selezioneBevande">
+                            <option value="">-- Scegli una bevanda --</option>
+                        </select>
+                    </div>
+                </fieldset>
+
+                <!-- Step 3: Dati personali -->
+                <fieldset class="form-section">
+                    <legend>👤 Step 3: I Tuoi Dati</legend>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="nome">Nome:</label>
+                            <input type="text" id="nome" name="nome" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="cognome">Cognome:</label>
+                            <input type="text" id="cognome" name="cognome" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="telefono">Numero di telefono:</label>
+                        <input type="tel" id="telefono" name="telefono" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                </fieldset>
+
+                <!-- Step 4: Consegna -->
+                <fieldset class="form-section">
+                    <legend>🚚 Step 4: Consegna/Ritiro</legend>
+                    <div class="form-group-radio">
+                        <label><input type="radio" name="modalitaConsegna" value="ritiro" required> Ritiro in pizzeria</label>
+                        <label><input type="radio" name="modalitaConsegna" value="consegna" required> Consegna a domicilio</label>
+                    </div>
+                    <div class="form-group">
+                        <label for="indirizzo">Indirizzo di consegna (se scegli consegna a domicilio):</label>
+                        <input type="text" id="indirizzo" name="indirizzo" placeholder="Via, Numero Civico, CAP, Città">
+                    </div>
+                    <div class="form-group">
+                        <label for="orario">Orario preferito per consegna/ritiro:</label>
+                        <input type="time" id="orario" name="orario" required>
+                    </div>
+                    <div class="form-group-radio">
+                        <label><input type="radio" name="pagamento" value="online" required> Pagamento online</label>
+                        <label><input type="radio" name="pagamento" value="consegna" required> Pagamento al corriere</label>
+                    </div>
+                </fieldset>
+
+                <button type="submit" id="btn-invia" class="btn-submit">Conferma Ordine</button>
+            </form>
+        </main>
+    </body>
+</html>
